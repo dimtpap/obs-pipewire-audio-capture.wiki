@@ -22,5 +22,5 @@ Alternatively, one can choose to capture all Nodes exposed by specific clients. 
 ## Listing available targets
 The problem with Nodes is that they usually exist only when the application is actively outputting sound. For example, Firefox will only create streams when it's playing media. Therefore, if listing based on Nodes, Firefox won't be in the list if it isn't playing any audio. Clients however are available, most of the time, for the entire lifetime of an application. So Firefox, even when not playing sound, can be listed since its Client is available in PipeWire. As mentioned before, some applications spin up a new PipeWire instance every time they create a stream, and therefore multiple Clients can belong to the same application.
 
-### Additional resources
+## Additional resources
 This [discussion](https://github.com/flatpak/xdg-desktop-portal/issues/957) for adding an application audio capture portal to xdg-desktop-portal.
