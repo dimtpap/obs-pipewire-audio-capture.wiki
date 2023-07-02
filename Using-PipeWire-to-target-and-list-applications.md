@@ -1,4 +1,4 @@
-### These are some observations made while working on this project. This is **NOT** some form of PipeWire documentation and my be inaccurate.
+### These are some observations made while working on this project. This is **NOT** some form of PipeWire documentation and may be inaccurate.
 
 Note: Discord is used as an example here, but it can be the case that all Electron/Chromium applications behave the same way.
 
